@@ -15,6 +15,9 @@
 .text-gray {
   color: #424242;
 }
+.text-primary {
+  color: #ff900e;
+}
 
 .text-light-gray {
   color: #727272;
@@ -33,6 +36,14 @@
   border: none;
   border-radius: 8px;
 }
+main {
+  max-width: 1309px;
+  margin: 0 auto;
+}
+main > section {
+  margin-top: 130px;
+}
+
 /* Header Styles */
 
 /*navbar related styles*/
@@ -53,7 +64,7 @@
 
 .navbar,
 .banner {
-  max-width: 1140px;
+  max-width: 1309px;
   margin: 0 auto;
 }
 
@@ -76,11 +87,53 @@
   width: 100%;
 }
 
+/*teams discussion features*/
+.teams {
+  align-items: center;
+}
+.teams-image-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.teams-features {
+  margin-left: 130px;
+  max-width: 530px;
+}
+.features-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+.features-title {
+  font-weight: 700;
+}
+#quick-list {
+  font-weight: 500;
+}
+
 /* Media Query Responsive */
 
 @media screen and (max-width: 576px) {
   .navbar,
-  .nav-links {
+  .nav-links,
+  .teams {
     flex-direction: column;
+  }
+  .teams-image-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .teams-features {
+    margin-left: 20px;
+  }
+}
+/*medium size device*/
+@media screen and(min-width:576px) and (max-width: 992px) {
+  .teams {
+    flex-direction: column;
+  }
+  .teams-features {
+    margin: 50px auto;
   }
 }
